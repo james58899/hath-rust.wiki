@@ -1,3 +1,7 @@
+hath-rust can directly replace the official jar, just put the executable file in the same directory as the jar and execute it.
+
+If you want to switch back to the official version, be sure to check **Verify cache integrity**.
+
 ## Binary
 1. Enter the directory of H@H
 2. Download binary from [Release](https://github.com/james58899/hath-rust/releases)
