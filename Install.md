@@ -1,6 +1,6 @@
 hath-rust can drop-in replacement the official jar, just put the executable file in the same directory as the jar and execute it.
 
-If you want to switch back to the official version, be sure to check **Verify cache integrity**.
+If you want to switch back to the official version, be sure to check **Verify cache integrity** in settings page.
 
 ## Binary
 1. Enter the directory of H@H
