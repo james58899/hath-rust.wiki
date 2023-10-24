@@ -4,16 +4,16 @@ The options of hath-rust are similar to the official ones. You can refer to the 
 Usage: hath-rust [OPTIONS]
 
 Options:
-      --port <PORT>
-      --cache-dir <CACHE_DIR>
-      --data-dir <DATA_DIR>
-      --download-dir <DOWNLOAD_DIR>
-      --log-dir <LOG_DIR>
-      --temp-dir <TEMP_DIR>
-      --disable-logging
-      --flush-log
-      --max-connection <MAX_CONNECTION>
-      --disable-ip-origin-check
+      --port <PORT>                      Overrides the port set in the client's settings
+      --cache-dir <CACHE_DIR>            Cache data location [default: cache]
+      --data-dir <DATA_DIR>              Login data location [default: data]
+      --download-dir <DOWNLOAD_DIR>      Downloader save location [default: download]
+      --log-dir <LOG_DIR>                Logs location [default: log]
+      --temp-dir <TEMP_DIR>              Temporary location for proxy request [default: tmp]
+      --disable-logging                  Disable writing non-error logs to file
+      --flush-log                        Flush the logs to disk every line
+      --max-connection <MAX_CONNECTION>  Override the max connection soft limit, should only be used in special cases [default: 0]
+      --disable-ip-origin-check          Disable server command ip check
   -h, --help                             Print help
   -V, --version                          Print version
 ```
