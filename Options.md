@@ -14,6 +14,7 @@ Options:
       --flush-log                        Flush the logs to disk every line
       --max-connection <MAX_CONNECTION>  Override the max connection soft limit, should only be used in special cases [default: 0]
       --disable-ip-origin-check          Disable server command ip check
+      --proxy <PROXY>                    Configure proxy for fetch cache
   -h, --help                             Print help
   -V, --version                          Print version
 ```
