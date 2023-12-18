@@ -1,8 +1,8 @@
 hath-rust can download cache files through a proxy. Speed​​test, RPC, and downloader will not go through the proxy.
 
-Since the image server does not support connection reuse, placing a proxy server closer to the image server and enabling keep-alive can significantly improve request latency. It can also improve network connection to image servers is poor.
+Since the image server does not support connection reuse, placing a proxy server closer to the image server and enabling keep-alive can significantly improve request latency. It can also improve network connection to image servers is bad.
 
-If the proxy cannot connect, it will automatically try to download without using the proxy.
+If the proxy cannot connect, it will automatically retry to download without using the proxy.
 
 **Currently only supports http(s) and socks5 proxy, not support socks4.**
 
@@ -15,4 +15,4 @@ socks5 proxy:
 ```
 hath-rust --proxy socks5://myproxy:8080
 ```
-Because socks5 only forwards packets, it cannot reduce TCP handshake time by reusing connection, so it is **not recommended** to use socks5 unless the connect to the image server without proxy is poor.
+Because socks5 only forwards packets, it cannot reduce TCP handshake time by reusing connection, so it is **not recommended** to use socks5 unless the connect to the image server without proxy is bad.
