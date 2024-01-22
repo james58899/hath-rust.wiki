@@ -1,4 +1,6 @@
-hath-rust can download cache files through a proxy. Speed​​test, RPC, and downloader will not go through the proxy.
+hath-rust can download cache files through a proxy.
+
+Proxy only applies to downloads from the image server, so speed​​test, RPC, and downloader will not go through the proxy, but when the downloader fails to download from other clients fallbacks to the image server will be using the proxy.
 
 Since the image server does not support connection reuse, placing a proxy server closer to the image server and enabling keep-alive can significantly improve request latency. It can also improve network connection to image servers is bad.
 
