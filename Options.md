@@ -21,5 +21,5 @@ Options:
 
 ## Docker example
 ```bash
-docker run ... ghcr.io/james58899/hath-rust hath-rust --port <PORT>
+docker run ... ghcr.io/james58899/hath-rust --port <PORT>
 ```
