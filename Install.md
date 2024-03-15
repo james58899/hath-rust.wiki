@@ -22,3 +22,10 @@ docker run -p <PORT> \
     -d \
     ghcr.io/james58899/hath-rust
 ```
+
+* `-p` Bind port to host
+* `-v` Bind volume to /hath in container
+* `-w` Set working directory for hath-rust, it should contain `cache` `data` `log` `download` `tmp` in working directory
+* `--restart unless-stopped` Auto restart
+* `--stop-timeout 600` Wait 600s before force kill
+* `-d` Starts container in background
