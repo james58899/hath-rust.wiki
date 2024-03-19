@@ -17,5 +17,5 @@ see https://github.com/jemalloc/jemalloc/blob/dev/INSTALL.md
 2. Change working directory into hath-rust  
 `cd hath-rust`
 3. Build binary  
-`cargo build -r`
+`cargo build --release`
 4. If the build is successful, the binary should be at `target/release/hath-rust`.
