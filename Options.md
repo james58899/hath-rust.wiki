@@ -15,6 +15,7 @@ Options:
       --max-connection <MAX_CONNECTION>  Override the max connection soft limit, should only be used in special cases [default: 0]
       --disable-ip-origin-check          Disable server command ip check
       --proxy <PROXY>                    Configure proxy for fetch cache
+      --force-background-scan            Force background cache scan, even if verify cache integrity is enabled
   -h, --help                             Print help
   -V, --version                          Print version
 ```
