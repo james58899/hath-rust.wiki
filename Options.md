@@ -1,5 +1,6 @@
 The options of hath-rust are similar to the official ones. You can refer to the [Official wiki](https://ehwiki.org/wiki/Hentai@Home#Software).
 
+## Help
 ```
 Usage: hath-rust [OPTIONS]
 
@@ -19,6 +20,12 @@ Options:
   -h, --help                             Print help
   -V, --version                          Print version
 ```
+
+### Force background scan
+Normally the cache scan will run in the background, but if **Verify cache integrity** is checked on the settings page, a full cache scan will be performed to check the integrity of all files and wait for the scan to complete before starting the client, because corrupt cache files will reduce the quality score.
+
+If `--force-background-scan` is specified, the full cache scan will run in the background without waiting to complete before starting the client.  
+This is useful if you are not sure whether the cache file is corrupt and want to perform a full scan but don't want the client to be down for a long time.
 
 ## Docker example
 ```bash
