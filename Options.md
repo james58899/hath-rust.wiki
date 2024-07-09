@@ -5,7 +5,7 @@ The options of hath-rust are similar to the official ones. You can refer to the 
 Usage: hath-rust [OPTIONS]
 
 Options:
-      --port <PORT>                      Overrides the port set in the client's settings
+  -p, --port <PORT>                      Overrides the port set in the client's settings
       --cache-dir <CACHE_DIR>            Cache data location [default: cache]
       --data-dir <DATA_DIR>              Login data location [default: data]
       --download-dir <DOWNLOAD_DIR>      Downloader save location [default: download]
@@ -17,6 +17,7 @@ Options:
       --disable-ip-origin-check          Disable server command ip check
       --proxy <PROXY>                    Configure proxy for fetch cache
       --force-background-scan            Force background cache scan, even if verify cache integrity is enabled
+  -q...                                  Quiet console output (specify multiple times to be quieter)
   -h, --help                             Print help
   -V, --version                          Print version
 ```
