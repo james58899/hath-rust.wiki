@@ -3,10 +3,9 @@ hath-rust can drop-in replacement for the official jar, just put the executable 
 If you want to switch back to the official version, be sure to check **Verify cache integrity** on the settings page.
 
 ## Binary
-The gnu variants binary minimum requires glibc 2.31(Ubuntu 20.04), and it is recommended to use this first.  
-The musl variants are known to be less efficient and have not been tested, only try the musl variants in environments where glibc requirements cannot be met.
+The gnu variants binary minimum requires glibc 2.31(Ubuntu 20.04). If the environment does not meet the requirements, there is a musl variant that can be used.
 
-If you want to run on a platform that is not pre-compiled, you can try to [compile it yourself](https://github.com/james58899/hath-rust/wiki/Build).
+If you want to run on a platform that is not pre-compiled, you can try to [compile it yourself](https://github.com/james58899/hath-rust/wiki/Build), but it is not guaranteed to work.
 
 1. Enter the directory of H@H
 2. Download binary from [Release](https://github.com/james58899/hath-rust/releases)
