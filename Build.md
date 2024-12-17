@@ -2,11 +2,6 @@ Like other rust projects hath-rust uses cargo as build system and package manage
 It should be noted that since hath-rust uses some external libraries, compiling those libraries requires additional tools.
 
 ## Build dependencies
-### OpenSSL
-see https://github.com/openssl/openssl/blob/master/INSTALL.md
-* `make`
-* `perl`
-* C compiler
 ### jemalloc
 see https://github.com/jemalloc/jemalloc/blob/dev/INSTALL.md
 * `autoconf`
