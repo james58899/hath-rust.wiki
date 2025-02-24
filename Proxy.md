@@ -6,8 +6,6 @@ Since the image server does not support connection reuse, placing a proxy server
 
 If the proxy cannot connect, it will automatically retry to download without using the proxy.
 
-**Currently only supports http(s) and socks5 proxy, not support socks4.**
-
 ## Example
 http proxy:
 ```
