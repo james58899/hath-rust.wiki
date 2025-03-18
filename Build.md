@@ -3,8 +3,15 @@ It should be noted that since hath-rust uses some external libraries, compiling 
 
 ## Build dependencies
 ### jemalloc
-see https://github.com/jemalloc/jemalloc/blob/dev/INSTALL.md
+See https://github.com/jemalloc/jemalloc/blob/dev/INSTALL.md
 * `autoconf`
+
+### aws-lc-rs
+See https://aws.github.io/aws-lc-rs/requirements/index.html
+* `cmake`
+* `libclang` (for bindgen)
+* `bindgen-cli` (for bindgen)
+* `NASM` (Windows only)
 
 ## Build
 1. Clone source code  
