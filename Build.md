@@ -9,8 +9,8 @@ See https://github.com/jemalloc/jemalloc/blob/dev/INSTALL.md
 ### aws-lc-rs
 See https://aws.github.io/aws-lc-rs/requirements/index.html
 * `cmake`
-* `libclang` (for bindgen)
-* `bindgen-cli` (for bindgen)
+* `libclang` (Optional, for bindgen)
+* `bindgen-cli` (Optional, for bindgen)
 * `NASM` (Windows only)
 
 ## Build
