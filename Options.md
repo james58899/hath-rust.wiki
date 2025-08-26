@@ -14,11 +14,13 @@ Options:
       --disable-logging                  Disable writing non-error logs to file
       --flush-log                        Flush the logs to disk every line
       --max-connection <MAX_CONNECTION>  Override the max connection soft limit, should only be used in special cases [default: 0]
-      --disable-ip-origin-check          Disable server command ip check
+      --disable-ip-origin-check          Disable server command ip check, also disable flood control
+      --disable-flood-control            Disable flood control
       --proxy <PROXY>                    Configure proxy for fetch cache
       --force-background-scan            Force background cache scan, even if verify cache integrity is enabled
   -q...                                  Quiet console output (specify multiple times to be quieter)
       --rpc-server-ip <RPC_SERVER_IP>    Override bootstrap RPC server IP, used if rpc.hentaiathome.net cannot be resolved or is blocked
+      --enable-metrics                   Enable metrics endpoint
   -h, --help                             Print help
   -V, --version                          Print version
 ```
