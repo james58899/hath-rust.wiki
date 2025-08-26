@@ -23,7 +23,7 @@ List of the metrics exported from hath-rust.
 | `hath_cache_capacity_bytes` | The maximum cache capacity setting. |
 | `hath_static_range` | The number of static ranges that actually contain the file. |
 | `hath_download_count_total` | The number of tasks received by H@H Downloader. |
-| `hath_donwload_file_count_total` | The number of files successfully downloaded by H@H Downloader. |
+| `hath_download_file_count_total` | The number of files successfully downloaded by H@H Downloader. |
 | `hath_download_size_bytes` | The size of files successfully downloaded by H@H Downloader. |
 | `hath_download_duration_seconds` | Histogram of download times for H@H Downloader. |
 
@@ -89,4 +89,4 @@ scrape_configs:
 ```
 
 ### Grafana dashboard
-Dashboard example: [H@H Status.json](https://github.com/user-attachments/files/21987316/H%40H.Status.json)
+Dashboard example: [H@H Status.json](https://github.com/user-attachments/files/21990299/H%40H.Status.json)
