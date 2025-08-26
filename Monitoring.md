@@ -1,4 +1,3 @@
-# Monitoring hath-rust
 To enable the metrics endpoint, you must specify the `--enable-metrics` parameter, which will provide metrics on the `/metrics` path.
 
 ## Metrics
