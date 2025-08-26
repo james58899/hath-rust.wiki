@@ -1,4 +1,9 @@
-To enable the metrics endpoint, you must specify the `--enable-metrics` parameter, which will provide metrics on the `/metrics` path.
+To enable the metrics endpoint, you must specify the `--enable-metrics` parameter,  
+which will provide metrics on the `/metrics` path using OpenMetrics text format.
+
+Please note that there are currently no access restrictions, so anyone can access the `/metrics` path.  
+This is generally not a problem, as metrics do not contain any sensitive information.  
+If you would like to have access restrictions, please open an issue to let me know.
 
 ## Metrics
 List of the metrics exported from hath-rust.
@@ -84,4 +89,4 @@ scrape_configs:
 ```
 
 ### Grafana dashboard
-Example dashboard file: [H@H Status.json](https://github.com/user-attachments/files/21987316/H%40H.Status.json)
+Dashboard example: [H@H Status.json](https://github.com/user-attachments/files/21987316/H%40H.Status.json)
