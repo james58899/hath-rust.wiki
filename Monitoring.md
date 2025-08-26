@@ -25,6 +25,8 @@ List of the metrics exported from hath-rust.
 ## Example
 This example uses Docker Compose to run Prometheus and Grafana and collect metrics from hath-rust.
 
+![Screenshot H@H Status - Dashboards - Grafana](https://github.com/user-attachments/assets/c3a9c31c-86af-40ff-8b69-9a0500b697f3)
+
 ### compose.yaml
 Example of Docker Compose configuration.
 
@@ -83,6 +85,3 @@ scrape_configs:
 
 ### Grafana dashboard
 Example dashboard file: [H@H Status.json](https://github.com/user-attachments/files/21987316/H%40H.Status.json)
-
-![Screenshot H@H Status - Dashboards - Grafana](https://github.com/user-attachments/assets/c3a9c31c-86af-40ff-8b69-9a0500b697f3)
-
