@@ -28,9 +28,9 @@ List of the metrics exported from hath-rust.
 | `hath_download_duration_seconds` | Histogram of download times for H@H Downloader. |
 
 ## Example
-This example uses Docker Compose to run Prometheus and Grafana and collect metrics from hath-rust.
-
-![Screenshot H@H Status - Dashboards - Grafana](https://github.com/user-attachments/assets/c3a9c31c-86af-40ff-8b69-9a0500b697f3)
+This example uses Docker Compose to run Prometheus and Grafana and collect metrics from hath-rust.  
+A sample Grafana dashboard is available for download at the end of this page.
+![Screenshot H@H Status - Dashboards - Grafana](https://github.com/user-attachments/assets/4c58b6a0-4664-42ab-b08d-74e93ca3d0ab)
 
 ### compose.yaml
 Example of Docker Compose configuration.
@@ -89,4 +89,10 @@ scrape_configs:
 ```
 
 ### Grafana dashboard
-Dashboard example: [H@H Status.json](https://github.com/user-attachments/files/21990299/H%40H.Status.json)
+Example: [H@H Status.json](https://github.com/user-attachments/files/22954440/H%40H.Status.json)
+<details>
+<summary>For older version</summary>
+
+**1.12.1**: [H@H Status.json](https://github.com/user-attachments/files/21990299/H%40H.Status.json)
+
+</details>
