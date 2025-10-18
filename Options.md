@@ -21,6 +21,7 @@ Options:
   -q...                                  Quiet console output (specify multiple times to be quieter)
       --rpc-server-ip <RPC_SERVER_IP>    Override bootstrap RPC server IP, used if rpc.hentaiathome.net cannot be resolved or is blocked
       --enable-metrics                   Enable metrics endpoint
+      --sni-strict                       Enable strict SNI checking. Reject connections with SNI mismatches to avoid being discovered by scanners. (May reduce quality)
   -h, --help                             Print help
   -V, --version                          Print version
 ```
@@ -30,6 +31,12 @@ Normally the cache scan will run in the background, but if **Verify cache integr
 
 If `--force-background-scan` is specified, the full cache scan will run in the background without waiting to complete before starting the client.  
 This is useful if you are not sure whether the cache file is corrupt and want to perform a full scan but don't want the client to be down for a long time.
+
+
+### Strict SNI checking
+Enabling SNI checking will reject connections with missing or mismatched SNI, which can help avoid being discovered by scanners.  
+However, third-party reader apps may not send SNI, and these connections will be rejected, which may result in reduced quality.  
+Additionally, monitoring endpoints will be affected.
 
 ## Docker example
 ```bash
