@@ -13,7 +13,7 @@ If you want to run on a platform that is not pre-compiled, you can try to [compi
 
 ## Docker
 ```bash
-docker run -p <PORT> \
+docker run -p <PORT>:<PORT> \
     -v <H@H directory>:/hath \
     -w /hath \
     --restart unless-stopped \
