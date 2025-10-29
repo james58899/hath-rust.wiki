@@ -22,6 +22,7 @@ Options:
       --rpc-server-ip <RPC_SERVER_IP>    Override bootstrap RPC server IP, used if rpc.hentaiathome.net cannot be resolved or is blocked
       --enable-metrics                   Enable metrics endpoint
       --sni-strict                       Enable strict SNI checking. Reject connections with SNI mismatches to avoid being discovered by scanners. (May reduce quality)
+      --enable-h3                        Experimental HTTP3
   -h, --help                             Print help
   -V, --version                          Print version
 ```
