@@ -90,10 +90,11 @@ scrape_configs:
 ```
 
 ### Grafana dashboard
-Example: [H@H Status.json](https://github.com/user-attachments/files/22954440/H%40H.Status.json)
+Example: [H@H Status.json](https://github.com/user-attachments/files/23224176/H%40H.Status.json)
 <details>
 <summary>For older version</summary>
 
-**1.12.1**: [H@H Status.json](https://github.com/user-attachments/files/21990299/H%40H.Status.json)
+* **1.12.2~1.13.1**: [H@H Status.json](https://github.com/user-attachments/files/22954440/H%40H.Status.json)
+* **1.12.1**: [H@H Status.json](https://github.com/user-attachments/files/21990299/H%40H.Status.json)
 
 </details>
