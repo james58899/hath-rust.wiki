@@ -43,5 +43,5 @@ To verify HTTP/3 is working properly, you can download curl that supports HTTP/3
 
 Example command:
 ```
-./curl -v -k --http3 https://127.0.0.1:443
+./curl -v -k --http3 https://<public ip>:443
 ```
