@@ -13,7 +13,8 @@ If you want to run on a platform that is not pre-compiled, you can try to [compi
 
 ## Docker
 ```shell
-docker run -p <PORT>:<PORT> \
+docker run --name hath \
+    -p <PORT>:<PORT> \
     -v <H@H directory>:/hath \
     -w /hath \
     --restart unless-stopped \
@@ -22,6 +23,7 @@ docker run -p <PORT>:<PORT> \
     ghcr.io/james58899/hath-rust
 ```
 
+* `--name` Container name
 * `-p` Bind port to host
 * `-v` Bind volume to /hath in container
 * `-w` Set the working directory for hath-rust, it should contain `cache` `data` `log` `download` `tmp` in the working directory
@@ -33,7 +35,8 @@ docker run -p <PORT>:<PORT> \
 If the H@H directory has a different owner, you can add the `-u <UID>:<GID>` option to change the user.  
 Example of run as current user:
 ```shell
-docker run -p <PORT>:<PORT> \
+docker run --name hath \
+    -p <PORT>:<PORT> \
     -u $(id -u):$(id -g) \
     -v <H@H directory>:/hath \
     ...
