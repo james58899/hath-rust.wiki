@@ -12,7 +12,7 @@ If you want to run on a platform that is not pre-compiled, you can try to [compi
 5. (Recommend) Make hath-rust as a service and start it automatically when booting
 
 ## Docker
-```bash
+```shell
 docker run -p <PORT>:<PORT> \
     -v <H@H directory>:/hath \
     -w /hath \
@@ -28,3 +28,15 @@ docker run -p <PORT>:<PORT> \
 * `--restart unless-stopped` Auto-restart
 * `--stop-timeout 600` Wait 600s before force kill
 * `-d` Starts container in background
+
+### Run as non-root user
+If the H@H directory has a different owner, you can add the `-u <UID>:<GID>` option to change the user.  
+Example of run as current user:
+```shell
+docker run -p <PORT>:<PORT> \
+    -u $(id -u):$(id -g) \
+    -v <H@H directory>:/hath \
+    ...
+```
+Docker by default allows `NET_BIND_SERVICE` to allow bind to ports less than 1024.  
+If a bind error occurs, you can try adding `--cap-add NET_BIND_SERVICE`.
